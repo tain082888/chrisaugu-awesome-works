@@ -10,6 +10,7 @@ Collection of all awesome websites/projects/apps I stumbled upon.
 * [Linear Algebra](http://www.math.odu.edu/~bogacki/cgi-bin/lat.cgi?c=span) - Linear Algebra
 * [Demos](https://mathdemos.xyz/demos.html) - Interactive Mathematics Demonstrations
 * [AlgebraCalculator](https://algebracalculator.net/)
+* [Jisuanqi 3000](https://jsq3000.com/) - China-localized online calculators for mortgage, income tax, salary, auto purchase cost, compound interest, BMI and body fat
 
 ## Developers 
 * [Quora](https://www.quora.com/) - 
